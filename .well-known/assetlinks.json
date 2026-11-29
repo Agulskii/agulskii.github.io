@@ -1,0 +1,8 @@
+[{
+  "relation": ["delegate_permission/common.handle_all_urls"],
+  "target": {
+    "namespace": "android_app",
+    "package_name": "io.github.agulskii.kabeli",
+    "sha256_cert_fingerprints": ["41:8D:4F:48:75:38:DB:97:DE:D9:B2:CD:8A:2B:18:0B:63:6F:19:31:DD:C9:2D:12:6F:B4:39:72:D1:74:AA:FF"]
+  }
+}]
