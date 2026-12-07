@@ -1,8 +1,18 @@
-[{
-  "relation": ["delegate_permission/common.handle_all_urls"],
-  "target": {
-    "namespace": "android_app",
-    "package_name": "io.github.agulskii.kabeli",
-    "sha256_cert_fingerprints": ["41:8D:4F:48:75:38:DB:97:DE:D9:B2:CD:8A:2B:18:0B:63:6F:19:31:DD:C9:2D:12:6F:B4:39:72:D1:74:AA:FF"]
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "io.github.agulskii.kabeli",
+      "sha256_cert_fingerprints": ["41:8D:4F:48:75:38:DB:97:DE:D9:B2:CD:8A:2B:18:0B:63:6F:19:31:DD:C9:2D:12:6F:B4:39:72:D1:74:AA:FF"]
+    }
+  },
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "io.github.agulskii.twa",
+      "sha256_cert_fingerprints": ["3C:20:07:52:71:86:01:B2:A3:31:C2:49:E6:EE:DD:27:60:D3:99:09:73:06:B2:42:4E:6E:35:13:97:87:77:41"]
+    }
   }
-}]
+]
